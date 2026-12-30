@@ -3,82 +3,110 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://fonts.googleapis.com" rel="stylesheet" />
+    <title>Services & Expertise - Haki Nafsi by Nour</title>
+    <meta name="description" content="Individual psychotherapy, couples therapy, family counseling and psychological assessments including WISC-IV and projective tests." />
+    <meta name="theme-color" content="#d5b292" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Services & Expertise - Haki Nafsi by Nour" />
+    <meta property="og:description" content="Individual psychotherapy, couples therapy, family counseling and psychological assessments including WISC-IV and projective tests." />
+    <link rel="icon" href="Icons/Logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Ultra:wght@400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <title>Haki Nafsi by Nour - Services & Expertise</title>
+    <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/services.css" />
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="banner">
       <div class="container">
-        <div class="logo">
+        <a class="logo" href="home.html" aria-label="Haki Nafsi by Nour - Home">
           <img
             src="Icons/Logo.svg"
-            oncontextmenu="return false;"
             class="image_logo"
-            alt="Haki Nafsi Logo"
+            alt=""
+            width="47"
+            height="50"
           />
-          <h3 class="logo_title">Haki Nafsi by Nour</h3>
-        </div>
-        <nav>
+          <span class="logo_title">Haki Nafsi by Nour</span>
+        </a>
+        <nav aria-label="Main">
           <ul>
-            <li><a  href="index.html">Home</a></li>
+            <li><a href="home.html">Home</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="services.html" class="active">Services & Expertise</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="services.html" class="active" aria-current="page">Services &amp; Expertise</a></li>
+            <li><a href="home.html#contact">Contact</a></li>
           </ul>
         </nav>
-        <div class="hamburger" onclick="toggleMenu()">
-          <img src="Icons/sandwich.svg" />
-        </div>
+        <button
+          class="hamburger"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="sidebar"
+        >
+          <svg class="icon" width="22" height="16" viewBox="0 0 18 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M1 1h16M1 6.5h16M1 12h16"/></svg>
+        </button>
       </div>
     </header>
     <div class="sidebar" id="sidebar">
-      <span class="close" onclick="toggleMenu()"
-        ><img src="Icons/x.svg"
-      /></span>
-      <a href="index.html" >Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html" class="active">Services & Expertise</a>
-      <a href="index.html#contact">Contact</a>
+      <button class="close" type="button" aria-label="Close menu">
+        <svg class="icon" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l14 14M18 4L4 18"/></svg>
+      </button>
+      <nav aria-label="Mobile">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active" aria-current="page">Services &amp; Expertise</a>
+        <a href="home.html#contact">Contact</a>
+      </nav>
     </div>
-    <div class ="info">
-      <div class = "cards-wrapper">
-        <div class ="services">
-            <H2>Therapeutic Approaches</H2>
-            <ul>
-                <li>Individual Psychotherapy</li>
-                <li>Couples Therapy</li>
-                <li>Family Counseling</li>
-            </ul>
-        </div>
-        <div class="services">
-            <H2>Professional Roles</H2>
-            <ul>
-                <li>Licensed Clinical Psychologist</li>
-                <li>Family Counselor at a Family Court</li>
-                <li>Facilitator of Constellation Work</li>
-            </ul>
-        </div>
-        <div class="services">
-            <H2>Psychological Assessments</H2>
-            <ul>
-                <li>WISC-IV</li>
-                <li>Projective Tests (TAT, CAT, FAT..)</li>
-                <li>Personality Assessments</li>
-                <li>Developmental & Behavioral Evaluations</li>
-            </ul>
-        </div>
-        </div>
-    </div>
-  </body>
+    <main id="main" class="info">
+      <h1 class="services-title">Services &amp; Expertise</h1>
+      <div class="cards-wrapper">
+        <section class="services">
+          <h2>Therapeutic Approaches</h2>
+          <ul>
+            <li>Individual Psychotherapy</li>
+            <li>Couples Therapy</li>
+            <li>Family Counseling</li>
+            <li>Schema Therapy</li>
+            <li>EMDR Therapy</li>
+          </ul>
+        </section>
+        <section class="services">
+          <h2>Professional Roles</h2>
+          <ul>
+            <li>Licensed Clinical Psychologist</li>
+            <li>Family Counselor at a Family Court</li>
+            <li>Facilitator of Constellation Work</li>
+          </ul>
+        </section>
+        <section class="services">
+          <h2>Psychological Assessments</h2>
+          <ul>
+            <li>WISC-IV</li>
+            <li>Projective Tests (TAT, CAT, FAT..)</li>
+            <li>Personality Assessments</li>
+            <li>Developmental &amp; Behavioral Evaluations</li>
+          </ul>
+        </section>
+      </div>
+      <a href="home.html#contact" class="btn services-cta">Get in Touch</a>
+    </main>
+    <footer class="footer">
+      <p>&copy; <span data-year>2026</span> Haki Nafsi by Nour. All rights reserved.</p>
+    </footer>
     <script src="hakiNafsi.js"></script>
+  </body>
 </html>
